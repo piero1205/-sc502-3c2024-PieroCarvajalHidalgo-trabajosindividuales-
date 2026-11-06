@@ -1,0 +1,13 @@
+ESTADO DE CUENTA DE TARJETA DE CREDITO
+
+Detalle de Transacciones:
+ID: 1 | Supermercado | Monto: $150.50
+ID: 2 | Gasolina | Monto: $45.00
+ID: 3 | Restaurante | Monto: $35.25
+ID: 4 | Farmacia | Monto: $20.00
+
+----------------------------------------
+Monto Total de Contado: $250.75
+Interes aplicado (2.6%): $6.52
+Cash Back aplicado (0.1%): $0.25
+Monto Final a Pagar: $257.02
