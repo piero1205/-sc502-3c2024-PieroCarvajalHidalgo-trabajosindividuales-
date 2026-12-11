@@ -1,0 +1,354 @@
+/* ===== Estilos generales ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef1f7;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #1e2a4a;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #1e2a4a;
+}
+
+p {
+    margin-bottom: 8px;
+}
+
+/* ===== Encabezado y menu ===== */
+.encabezado {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.menu a.activo {
+    background: #3b82f6;
+    color: white;
+}
+
+.menu a.salir:hover {
+    background: #dc2626;
+}
+
+.usuario {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* ===== Contenido ===== */
+.contenido {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+    margin-bottom: 20px;
+}
+
+.accesos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.acceso {
+    text-decoration: none;
+    color: inherit;
+    border-left: 5px solid #3b82f6;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.acceso:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.pie {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* ===== Formularios ===== */
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+input[readonly] {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+input.invalido, select.invalido {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+input.valido, select.valido {
+    border-color: #16a34a;
+}
+
+.texto-error {
+    color: #dc2626;
+    font-size: 13px;
+    display: block;
+    min-height: 18px;
+    margin-top: 3px;
+}
+
+.campo {
+    margin-bottom: 12px;
+}
+
+.formulario {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+.botones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* ===== Botones ===== */
+.boton {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.boton:hover {
+    background: #1d4ed8;
+}
+
+.boton:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.boton.secundario {
+    background: #64748b;
+}
+
+.boton.secundario:hover {
+    background: #475569;
+}
+
+/* ===== Alertas ===== */
+.alerta {
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.alerta.exito {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.alerta.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.oculto {
+    display: none;
+}
+
+/* ===== Consulta de naves ===== */
+.filtros {
+    display: grid;
+    grid-template-columns: 200px 1fr auto;
+    gap: 15px;
+    align-items: start;
+    margin: 15px 0;
+}
+
+.campo-boton {
+    padding-top: 24px;
+}
+
+.total {
+    font-size: 14px;
+    color: #475569;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 11px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+th {
+    background: #1e3a8a;
+    color: white;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+.estado {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.estado.disponible {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.estado.mision {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.estado.mantenimiento {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* ===== Login ===== */
+.pagina-login {
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+.caja-login {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.caja-login h1 {
+    text-align: center;
+}
+
+.caja-login .subtitulo {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.caja-login input {
+    margin-bottom: 15px;
+}
+
+.caja-login .boton {
+    width: 100%;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 700px) {
+    .filtros {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-boton {
+        padding-top: 0;
+    }
+
+    .encabezado {
+        justify-content: center;
+    }
+}
